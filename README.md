@@ -10,8 +10,15 @@ This project was inspired by CAMEbruteforcer and aims to collect as many brute-f
 
 > **Responsible use:** Only test devices and frequencies you own or are explicitly authorized to operate. This project is for educational and interoperability research; use it in accordance with local radio regulations.
 
+## Demo
+
+[**Watch the project demo**](assets/flipper-zero-demo.mp4)
+
+[Download the MP4](assets/flipper-zero-demo.mp4)
+
 ## Contents
 
+- [Demo](#demo)
 - [How It Works](#how-it-works)
 - [Generate the Files](#generate-the-files)
 - [Search Strategy](#search-strategy)
